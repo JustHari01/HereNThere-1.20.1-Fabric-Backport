@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "herenthere",
+  "name": "Here 'n' There (UNOFFICIAL)",
+  "version": "0.6.0+1.20.1-unofficial.1",
+  "license": "Apache-2.0",
+  "authors": [
+    "NotRyken",
+    "JustHari01 (backport)"
+  ],
+  "environment": "client",
+  "icon": "assets/herenthere/icon.png",
+  "entrypoints": {
+    "client": [
+      "dev.terminalmc.herenthere.HereNThereFabric"
+    ],
+    "modmenu": [
+      "dev.terminalmc.herenthere.compat.modmenu.ModMenuImpl"
+    ]
+  },
+  "mixins": [
+    "herenthere.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "cloth-config2": "*"
+  }
+}
