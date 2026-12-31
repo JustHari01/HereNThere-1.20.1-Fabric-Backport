@@ -14,4 +14,3 @@ The backport combines the common and Fabric sources in one Loom build. It target
 
 Build with JDK 21 using `gradlew.bat remapJar`. The isolated Fabric 1.20.1 client on Java 21 loaded the remapped JAR through Loom. Six Tab tests passed in a singleplayer world, covering both aliases, both delimiters, a mid-line replacement and a word that should remain unchanged. Java 17 runtime, multiplayer, other chat mods and the settings screen have not been tested.
 
-AI tools assisted with the backport, test automation and documentation.
